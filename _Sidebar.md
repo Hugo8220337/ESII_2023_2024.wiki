@@ -1,6 +1,6 @@
 [Sphere Wizard Home](home)
 
-[1. Configuration management plan](Sphere Wizard Project CMP)
+[1. Configuration management plan](Sphere_Wizard_Project_CMP)
 
 - [1.1 Introduction](Introduction)
 
