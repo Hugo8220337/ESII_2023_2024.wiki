@@ -1,0 +1,39 @@
+[Sphere Wizard Home](home)
+
+[1. Configuration management plan](Sphere Wizard Project CMP)
+
+- [1.1 Introduction](Introduction)
+
+- [1.2 Software Configuration Management](2.0 Software_Configuration_Management)
+
+- [1.3 Software Configuration Management Activities](3.0 SCM_activities)
+
+- [1.4 Configuration Status And Accounting](Configuration_Status_and_Accounting)
+
+- [1.5 Framework and Tools for Effective SCM Practices](Framework_and_Tools_for_Effective_SCM_Practices)
+
+- [1.6 Glossary](Glossary)
+
+[2. Test Master Plan](Sphere_Wizard_Project_TMP)
+
+- [1.1 Introduction](TMP_Introduction)
+
+- [1.2 What to and what not to test](TMP_whatToTest)
+
+- [1.3 Approach](Approach)
+
+- [1.4 item Pass/Fail Criteria](Test_Criteria)
+
+- [1.5 Test Deliverables](Test_Deliverables)
+
+[3. User Manual](User_Manual)
+
+[4. Diagrams](Diagrams)
+
+[5. Test Documentation](Test_Documentation)
+
+[6. Test Documentation GitlabVersion](Test_Documentation_GitlabVersion)
+
+[7. General restrospective](General_Retrospective)
+
+[8. Sources](Sources)
