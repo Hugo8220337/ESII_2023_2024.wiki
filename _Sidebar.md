@@ -4,9 +4,9 @@
 
 - [1.1 Introduction](Introduction)
 
-- [1.2 Software Configuration Management](2.0 Software_Configuration_Management)
+- [1.2 Software Configuration Management](2.0_Software_Configuration_Management)
 
-- [1.3 Software Configuration Management Activities](3.0 SCM_activities)
+- [1.3 Software Configuration Management Activities](3.0_SCM_activities)
 
 - [1.4 Configuration Status And Accounting](Configuration_Status_and_Accounting)
 
