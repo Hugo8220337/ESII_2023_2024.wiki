@@ -1,0 +1,1 @@
+- Group 22 will be following a Test driven approach, this because it's been demanded of the software engineering II course unit. The process of this approach means that in each sprint, the design for tests and the code for said tests will be done before doing any project functional code. This process in explained in the SCM document in Configuration Status And Accounting section.
